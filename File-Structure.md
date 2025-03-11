@@ -1,9 +1,9 @@
-# Budgetr
-> ## entry point: Budgetr.swift
-> ## models
-> > Budget.swift
-> > Expense.swift
-> ## views
-> > ContentView.swift
-> > AddExpenseView.swift
-> > BudgetEditView.swift
+# Budgetr App
+> ## Entry point: Budgetr.swift
+> ## Models
+> > ### Budget.swift
+> > ### Expense.swift
+> ## Views
+> > ### ContentView.swift
+> > ### AddExpenseView.swift
+> > ### BudgetEditView.swift
