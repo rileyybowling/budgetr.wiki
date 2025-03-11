@@ -1,5 +1,5 @@
 # Budgetr App
- ## Entry point: Budgetr.swift
+ ## Entry point: [BudgetrApp.swift](https://github.com/rileyybowling/budgetr/wiki/BudgetrApp.swift)
  ## Models
  > ### [Budget.swift](https://github.com/rileyybowling/budgetr/wiki/Budget.swift)
  > ### [Expense.swift](https://github.com/rileyybowling/budgetr/wiki/Expense.swift)
