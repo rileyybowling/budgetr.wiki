@@ -9,7 +9,7 @@ This is the file that will hold the budget object, of which a new instantiation 
 > This simply imports the SwiftData framework that makes managing persistence easier. 
 
 `@Model`  
-> This allows persistence through the app.
+> This macro allows persistence through the app.
 
 `var name: String`  
 > name variable.  
