@@ -4,6 +4,10 @@ This is the file that will hold the budget object, of which a new instantiation 
 ***
 
 # Necessary Elements
+
+`import SwiftData`
+> This simply imports the SwiftData framework that makes managing persistence easier. 
+
 `@Model`  
 > This allows persistence through the app.
 
